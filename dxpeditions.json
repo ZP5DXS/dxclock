@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-01T02:31:34.767380+00:00",
+  "updated_utc": "2026-12-02T02:58:47.233456+00:00",
   "entries": [
     {
       "call": "3A",
@@ -94,6 +94,13 @@
       "modes": "SSB / FT8 / FT4"
     },
     {
+      "call": "C93PA",
+      "entity": "Mozambique",
+      "start": "2026-11-28",
+      "end": "2027-01-31",
+      "modes": "CW / SSB / FT8 / RTTY"
+    },
+    {
       "call": "E51RAR",
       "entity": "South Cook Is",
       "start": "2027-04-12",
@@ -129,13 +136,6 @@
       "modes": "SSB / FT8"
     },
     {
-      "call": "HR5",
-      "entity": "Honduras",
-      "start": "2026-11-23",
-      "end": "2026-11-30",
-      "modes": "No especificado"
-    },
-    {
       "call": "HR9",
       "entity": "Honduras",
       "start": "2026-11-25",
@@ -162,6 +162,13 @@
       "start": "2027-01-19",
       "end": "2027-01-27",
       "modes": "No especificado"
+    },
+    {
+      "call": "PJ7UK",
+      "entity": "Sint Maarten",
+      "start": "2026-11-28",
+      "end": "2026-12-06",
+      "modes": "CW / SSB / FT8"
     },
     {
       "call": "PZ5KW",
