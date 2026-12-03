@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-02T02:58:47.233456+00:00",
+  "updated_utc": "2026-12-03T07:46:19.387709+00:00",
   "entries": [
     {
       "call": "3A",
@@ -15,13 +15,6 @@
       "start": "2026-11-20",
       "end": "2026-12-03",
       "modes": "No especificado"
-    },
-    {
-      "call": "3B9",
-      "entity": "Rodrigues I",
-      "start": "2026-11-22",
-      "end": "2026-12-02",
-      "modes": "CW / SSB"
     },
     {
       "call": "3Y0L",
@@ -171,13 +164,6 @@
       "modes": "CW / SSB / FT8"
     },
     {
-      "call": "PZ5KW",
-      "entity": "Surinam",
-      "start": "2026-11-23",
-      "end": "2026-12-01",
-      "modes": "SSB / FT8"
-    },
-    {
       "call": "S79",
       "entity": "Seychelles",
       "start": "2026-12-28",
@@ -206,13 +192,6 @@
       "modes": "CW / SSB"
     },
     {
-      "call": "TZ4AM",
-      "entity": "Mali",
-      "start": "2026-10-22",
-      "end": "2026-12-02",
-      "modes": "CW / SSB"
-    },
-    {
       "call": "V4",
       "entity": "St Kitts & Nevis",
       "start": "2027-02-03",
@@ -225,13 +204,6 @@
       "start": "2027-05-27",
       "end": "2027-06-03",
       "modes": "CW"
-    },
-    {
-      "call": "V6AIU",
-      "entity": "Micronesia",
-      "start": "2026-11-26",
-      "end": "2026-12-01",
-      "modes": "CW / FT8 / RTTY"
     },
     {
       "call": "V6XG",
@@ -309,6 +281,13 @@
       "start": "2027-01-10",
       "end": "2027-10-17",
       "modes": "SSB / FT8"
+    },
+    {
+      "call": "VU4DX",
+      "entity": "Andaman Is",
+      "start": "2027-01-09",
+      "end": "2027-01-17",
+      "modes": "CW / SSB / FT8"
     },
     {
       "call": "XR0Z",
