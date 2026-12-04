@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-04T08:01:34.562773+00:00",
+  "updated_utc": "2026-12-04T20:58:16.974713+00:00",
   "entries": [
     {
       "call": "3A",
@@ -122,6 +122,13 @@
       "modes": "SSB / FT8"
     },
     {
+      "call": "HD5EC",
+      "entity": "Ecuador",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "modes": "SSB / FT8 / FT4"
+    },
+    {
       "call": "HR9",
       "entity": "Honduras",
       "start": "2026-11-25",
@@ -175,7 +182,7 @@
       "entity": "Seychelles",
       "start": "2026-12-28",
       "end": "2027-01-08",
-      "modes": "No especificado"
+      "modes": "CW / SSB"
     },
     {
       "call": "T8",
@@ -260,6 +267,13 @@
       "start": "2027-05-27",
       "end": "2027-06-12",
       "modes": "CW / SSB / FT8 / FT4"
+    },
+    {
+      "call": "VP8DPD",
+      "entity": "Falkland Is",
+      "start": "2026-12-14",
+      "end": "2027-01-20",
+      "modes": "SSB / FT8"
     },
     {
       "call": "VP8TAA",
