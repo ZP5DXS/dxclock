@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-03T07:46:19.387709+00:00",
+  "updated_utc": "2026-12-04T08:01:34.562773+00:00",
   "entries": [
     {
       "call": "3A",
@@ -8,13 +8,6 @@
       "start": "2027-03-02",
       "end": "2027-03-09",
       "modes": "CW / SSB / FT8 / FT4"
-    },
-    {
-      "call": "3B8",
-      "entity": "Mauritius",
-      "start": "2026-11-20",
-      "end": "2026-12-03",
-      "modes": "No especificado"
     },
     {
       "call": "3Y0L",
@@ -143,6 +136,13 @@
       "modes": "SSB"
     },
     {
+      "call": "JD1",
+      "entity": "Ogasawara",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "modes": "CW / SSB"
+    },
+    {
       "call": "KH0",
       "entity": "Marianas",
       "start": "2026-12-29",
@@ -154,6 +154,13 @@
       "entity": "Sint Maarten",
       "start": "2027-01-19",
       "end": "2027-01-27",
+      "modes": "No especificado"
+    },
+    {
+      "call": "PJ7FB",
+      "entity": "Sint Martin",
+      "start": "2026-12-03",
+      "end": "2026-12-05",
       "modes": "No especificado"
     },
     {
