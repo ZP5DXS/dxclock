@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-05T20:40:19.134768+00:00",
+  "updated_utc": "2026-12-06T07:47:06.036883+00:00",
   "entries": [
     {
       "call": "3A",
@@ -122,13 +122,6 @@
       "modes": "SSB / FT8 / FT4"
     },
     {
-      "call": "HR9",
-      "entity": "Honduras",
-      "start": "2026-11-25",
-      "end": "2026-12-05",
-      "modes": "No especificado"
-    },
-    {
       "call": "J6",
       "entity": "St Lucia",
       "start": "2027-03-09",
@@ -154,13 +147,6 @@
       "entity": "Sint Maarten",
       "start": "2027-01-19",
       "end": "2027-01-27",
-      "modes": "No especificado"
-    },
-    {
-      "call": "PJ7FB",
-      "entity": "Sint Martin",
-      "start": "2026-12-03",
-      "end": "2026-12-05",
       "modes": "No especificado"
     },
     {
@@ -316,13 +302,6 @@
       "start": "2027-11-13",
       "end": "2027-11-23",
       "modes": "CW / SSB / FT8 / FT4 / RTTY"
-    },
-    {
-      "call": "ZD7",
-      "entity": "St Helena",
-      "start": "2026-11-22",
-      "end": "2026-12-05",
-      "modes": "CW / SSB / FT8"
     },
     {
       "call": "ZD7LC",
