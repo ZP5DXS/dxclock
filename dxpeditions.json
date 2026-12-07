@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-06T20:41:32.329265+00:00",
+  "updated_utc": "2026-12-07T08:31:16.169535+00:00",
   "entries": [
     {
       "call": "3A",
@@ -115,13 +115,6 @@
       "modes": "SSB / FT8"
     },
     {
-      "call": "HD5EC",
-      "entity": "Ecuador",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "modes": "SSB / FT8 / FT4"
-    },
-    {
       "call": "J6",
       "entity": "St Lucia",
       "start": "2027-03-09",
@@ -148,13 +141,6 @@
       "start": "2027-01-19",
       "end": "2027-01-27",
       "modes": "No especificado"
-    },
-    {
-      "call": "PJ7UK",
-      "entity": "Sint Maarten",
-      "start": "2026-11-28",
-      "end": "2026-12-06",
-      "modes": "CW / SSB / FT8"
     },
     {
       "call": "S79",
