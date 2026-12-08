@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-07T08:31:16.169535+00:00",
+  "updated_utc": "2026-12-08T02:16:07.997239+00:00",
   "entries": [
     {
       "call": "3A",
@@ -14,6 +14,13 @@
       "entity": "Peter I",
       "start": "2027-02-01",
       "end": "2027-02-28",
+      "modes": "No especificado"
+    },
+    {
+      "call": "5H1LM",
+      "entity": "Tanzania",
+      "start": "2026-12-06",
+      "end": "2026-12-15",
       "modes": "No especificado"
     },
     {
@@ -50,6 +57,13 @@
       "start": "2027-01-09",
       "end": "2027-01-21",
       "modes": "CW / SSB"
+    },
+    {
+      "call": "9L1BXU",
+      "entity": "Sierra Leone",
+      "start": "2026-12-08",
+      "end": "2026-12-22",
+      "modes": "No especificado"
     },
     {
       "call": "9M8T",
@@ -123,6 +137,13 @@
     },
     {
       "call": "JD1",
+      "entity": "Minami Torishima",
+      "start": "2027-01-06",
+      "end": "2027-01-31",
+      "modes": "CW"
+    },
+    {
+      "call": "JD1",
       "entity": "Ogasawara",
       "start": "2027-01-15",
       "end": "2027-01-16",
@@ -148,6 +169,13 @@
       "start": "2026-12-28",
       "end": "2027-01-08",
       "modes": "CW / SSB"
+    },
+    {
+      "call": "T8",
+      "entity": "Palau",
+      "start": "2027-01-07",
+      "end": "2027-01-14",
+      "modes": "CW / SSB / FT8"
     },
     {
       "call": "T8",
