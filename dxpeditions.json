@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-08T18:44:05.094009+00:00",
+  "updated_utc": "2026-12-09T11:40:04.873952+00:00",
   "entries": [
     {
       "call": "3A",
@@ -10,11 +10,32 @@
       "modes": "CW / SSB / FT8 / FT4"
     },
     {
+      "call": "3D2GE",
+      "entity": "Fiji",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "modes": "CW"
+    },
+    {
+      "call": "3D2GE",
+      "entity": "Fiji",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "modes": "CW"
+    },
+    {
       "call": "3Y0L",
       "entity": "Peter I",
       "start": "2027-02-01",
       "end": "2027-02-28",
       "modes": "No especificado"
+    },
+    {
+      "call": "4S6",
+      "entity": "Sri Lanka",
+      "start": "2026-12-17",
+      "end": "2026-12-26",
+      "modes": "CW"
     },
     {
       "call": "5H1LM",
@@ -73,6 +94,13 @@
       "modes": "CW / SSB"
     },
     {
+      "call": "A52P",
+      "entity": "Bhutan",
+      "start": "2027-02-23",
+      "end": "2027-03-09",
+      "modes": "No especificado"
+    },
+    {
       "call": "C21GD",
       "entity": "Nauru",
       "start": "2026-12-10",
@@ -119,6 +147,13 @@
       "entity": "St Martin",
       "start": "2026-11-30",
       "end": "2026-12-09",
+      "modes": "CW"
+    },
+    {
+      "call": "FW",
+      "entity": "Wallis & Futuna",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
       "modes": "CW"
     },
     {
@@ -225,6 +260,20 @@
       "start": "2027-05-24",
       "end": "2027-06-07",
       "modes": "CW / SSB"
+    },
+    {
+      "call": "VK9",
+      "entity": "Christmas I",
+      "start": "2027-01-23",
+      "end": "2027-01-29",
+      "modes": "CW"
+    },
+    {
+      "call": "VK9",
+      "entity": "Cocos Keeling",
+      "start": "2027-01-19",
+      "end": "2027-01-22",
+      "modes": "CW"
     },
     {
       "call": "VP0SG",
