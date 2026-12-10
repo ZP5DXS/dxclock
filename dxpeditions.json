@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-10T03:18:44.155525+00:00",
+  "updated_utc": "2026-12-10T23:03:40.984173+00:00",
   "entries": [
     {
       "call": "3A",
@@ -49,7 +49,7 @@
       "entity": "Tanzania",
       "start": "2026-12-23",
       "end": "2027-01-06",
-      "modes": "CW / FT8 / FT4"
+      "modes": "CW / SSB / FT8 / FT4"
     },
     {
       "call": "5R8IC",
@@ -78,6 +78,13 @@
       "start": "2027-01-09",
       "end": "2027-01-21",
       "modes": "CW / SSB"
+    },
+    {
+      "call": "8Q7HT",
+      "entity": "Maldives",
+      "start": "2027-03-01",
+      "end": "2027-03-14",
+      "modes": "No especificado"
     },
     {
       "call": "9L1BXU",
@@ -129,6 +136,13 @@
       "modes": "CW / SSB"
     },
     {
+      "call": "EA8",
+      "entity": "Canary Is",
+      "start": "2026-12-22",
+      "end": "2027-01-03",
+      "modes": "SSB"
+    },
+    {
       "call": "FO",
       "entity": "French Polynesia",
       "start": "2027-05-17",
@@ -141,13 +155,6 @@
       "start": "2027-06-26",
       "end": "2027-07-13",
       "modes": "CW / SSB / FT8"
-    },
-    {
-      "call": "FS",
-      "entity": "St Martin",
-      "start": "2026-11-30",
-      "end": "2026-12-09",
-      "modes": "CW"
     },
     {
       "call": "FS",
@@ -339,13 +346,6 @@
       "modes": "CW / SSB / FT8"
     },
     {
-      "call": "XR0Z",
-      "entity": "Juan Fernandez Is",
-      "start": "2026-12-05",
-      "end": "2026-12-15",
-      "modes": "CW / SSB / FT8"
-    },
-    {
       "call": "XT2MAX",
       "entity": "Burkina Faso",
       "start": "2027-01-17",
@@ -365,6 +365,13 @@
       "start": "2027-11-13",
       "end": "2027-11-23",
       "modes": "CW / SSB / FT8 / FT4 / RTTY"
+    },
+    {
+      "call": "ZC4MK",
+      "entity": "Cyprus SBA",
+      "start": "2027-03-21",
+      "end": "2027-03-29",
+      "modes": "No especificado"
     },
     {
       "call": "ZD7LC",
