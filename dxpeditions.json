@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-12T09:44:50.100423+00:00",
+  "updated_utc": "2026-12-13T04:39:01.927715+00:00",
   "entries": [
     {
       "call": "3A",
@@ -248,6 +248,13 @@
       "modes": "CW / SSB"
     },
     {
+      "call": "TY5GG",
+      "entity": "Benin",
+      "start": "2027-01-10",
+      "end": "2027-04-05",
+      "modes": "No especificado"
+    },
+    {
       "call": "V4",
       "entity": "St Kitts & Nevis",
       "start": "2027-02-03",
@@ -365,6 +372,13 @@
       "start": "2027-11-13",
       "end": "2027-11-23",
       "modes": "CW / SSB / FT8 / FT4 / RTTY"
+    },
+    {
+      "call": "ZC4A",
+      "entity": "Cyprus SBA",
+      "start": "2027-01-16",
+      "end": "2027-01-23",
+      "modes": "CW / SSB"
     },
     {
       "call": "ZC4MK",
