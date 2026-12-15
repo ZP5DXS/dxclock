@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-14T14:27:50.845849+00:00",
+  "updated_utc": "2026-12-15T14:08:03.174646+00:00",
   "entries": [
     {
       "call": "3A",
@@ -64,6 +64,13 @@
       "start": "2026-11-08",
       "end": "2026-12-29",
       "modes": "CW / FT8 / FT4"
+    },
+    {
+      "call": "5Z4",
+      "entity": "Kenya",
+      "start": "2027-01-10",
+      "end": "2027-03-03",
+      "modes": "CW / SSB / FT8 / FT4"
     },
     {
       "call": "6O6X",
@@ -206,6 +213,13 @@
       "modes": "CW / SSB"
     },
     {
+      "call": "JD1",
+      "entity": "Palau",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "modes": "CW / SSB / FT8"
+    },
+    {
       "call": "KH0",
       "entity": "Marianas",
       "start": "2026-12-29",
@@ -304,6 +318,13 @@
       "modes": "CW"
     },
     {
+      "call": "VK9HSE",
+      "entity": "Norfolk I",
+      "start": "2027-04-14",
+      "end": "2027-04-21",
+      "modes": "SSB / FT8"
+    },
+    {
       "call": "VP0SG",
       "entity": "South Georgia I",
       "start": "2027-03-12",
@@ -400,6 +421,13 @@
       "start": "2026-12-14",
       "end": "2027-01-01",
       "modes": "CW / SSB"
+    },
+    {
+      "call": "ZF2CI",
+      "entity": "Cayman Is",
+      "start": "2027-03-06",
+      "end": "2027-03-14",
+      "modes": "No especificado"
     }
   ]
 }
