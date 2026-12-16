@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-15T14:08:03.174646+00:00",
+  "updated_utc": "2026-12-16T08:41:24.535430+00:00",
   "entries": [
     {
       "call": "3A",
@@ -36,13 +36,6 @@
       "start": "2026-12-17",
       "end": "2026-12-26",
       "modes": "CW"
-    },
-    {
-      "call": "5H1LM",
-      "entity": "Tanzania",
-      "start": "2026-12-06",
-      "end": "2026-12-15",
-      "modes": "No especificado"
     },
     {
       "call": "5H1RK",
