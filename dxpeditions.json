@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-16T21:12:42.487183+00:00",
+  "updated_utc": "2026-12-17T06:04:50.041828+00:00",
   "entries": [
     {
       "call": "3A",
@@ -113,13 +113,6 @@
       "start": "2027-02-23",
       "end": "2027-03-09",
       "modes": "No especificado"
-    },
-    {
-      "call": "C21GD",
-      "entity": "Nauru",
-      "start": "2026-12-10",
-      "end": "2026-12-16",
-      "modes": "CW / SSB / FT8 / FT4"
     },
     {
       "call": "C5H",
