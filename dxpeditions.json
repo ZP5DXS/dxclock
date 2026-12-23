@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-22T23:16:43.101781+00:00",
+  "updated_utc": "2026-12-23T06:14:10.732424+00:00",
   "entries": [
     {
       "call": "3A",
@@ -91,13 +91,6 @@
       "entity": "Maldives",
       "start": "2027-03-01",
       "end": "2027-03-14",
-      "modes": "No especificado"
-    },
-    {
-      "call": "9L1BXU",
-      "entity": "Sierra Leone",
-      "start": "2026-12-08",
-      "end": "2026-12-22",
       "modes": "No especificado"
     },
     {
