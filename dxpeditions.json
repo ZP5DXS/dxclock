@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-25T06:23:49.792276+00:00",
+  "updated_utc": "2026-12-25T18:49:11.739584+00:00",
   "entries": [
     {
       "call": "3A",
@@ -288,6 +288,13 @@
       "start": "2027-05-27",
       "end": "2027-06-03",
       "modes": "CW"
+    },
+    {
+      "call": "V47JA",
+      "entity": "St Kitts & Nevis",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "modes": "SSB / FT8"
     },
     {
       "call": "V6XG",
