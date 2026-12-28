@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-28T06:54:27.213411+00:00",
+  "updated_utc": "2026-12-28T22:40:08.614151+00:00",
   "entries": [
     {
       "call": "3A",
@@ -192,6 +192,13 @@
       "modes": "SSB"
     },
     {
+      "call": "J87",
+      "entity": "St Vincent",
+      "start": "2026-12-20",
+      "end": "2027-12-30",
+      "modes": "SSB"
+    },
+    {
       "call": "JD1",
       "entity": "Minami Torishima",
       "start": "2027-01-06",
@@ -218,6 +225,13 @@
       "start": "2026-12-29",
       "end": "2027-01-03",
       "modes": "CW / FT8"
+    },
+    {
+      "call": "P44AA",
+      "entity": "Aruba",
+      "start": "2027-01-22",
+      "end": "2027-02-03",
+      "modes": "CW / SSB"
     },
     {
       "call": "PJ6",
