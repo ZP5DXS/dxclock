@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-30T06:46:56.540189+00:00",
+  "updated_utc": "2026-12-30T23:38:19.209585+00:00",
   "entries": [
     {
       "call": "3A",
@@ -218,6 +218,13 @@
       "start": "2027-01-07",
       "end": "2027-01-10",
       "modes": "CW / SSB / FT8"
+    },
+    {
+      "call": "JW",
+      "entity": "Svalbard",
+      "start": "2027-10-06",
+      "end": "2027-10-11",
+      "modes": "CW / FT8"
     },
     {
       "call": "KH0",
