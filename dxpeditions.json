@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2026-12-31T19:57:59.692002+00:00",
+  "updated_utc": "2027-01-01T07:12:00.882924+00:00",
   "entries": [
     {
       "call": "3A",
@@ -402,13 +402,6 @@
       "modes": "SSB / FT8"
     },
     {
-      "call": "VP8TAA",
-      "entity": "Falkland Is",
-      "start": "2026-11-26",
-      "end": "2026-12-31",
-      "modes": "CW / SSB / FT8"
-    },
-    {
       "call": "VP8TAB",
       "entity": "Falkland Is",
       "start": "2026-11-26",
@@ -428,13 +421,6 @@
       "start": "2027-01-09",
       "end": "2027-01-17",
       "modes": "CW / SSB / FT8"
-    },
-    {
-      "call": "XU7O",
-      "entity": "Cambodia",
-      "start": "2026-11-21",
-      "end": "2026-12-31",
-      "modes": "FT8"
     },
     {
       "call": "XU7X",
