@@ -1,6 +1,6 @@
 {
   "source": "https://www.ng3k.com/Misc/adxoc.html",
-  "updated_utc": "2027-01-01T20:00:00.232711+00:00",
+  "updated_utc": "2027-01-02T06:43:02.189998+00:00",
   "entries": [
     {
       "call": "3A",
@@ -8,13 +8,6 @@
       "start": "2027-03-02",
       "end": "2027-03-09",
       "modes": "CW / SSB / FT8 / FT4"
-    },
-    {
-      "call": "3D2GE",
-      "entity": "Fiji",
-      "start": "2026-12-26",
-      "end": "2027-01-01",
-      "modes": "CW"
     },
     {
       "call": "3D2GE",
@@ -449,13 +442,6 @@
       "start": "2027-03-21",
       "end": "2027-03-29",
       "modes": "No especificado"
-    },
-    {
-      "call": "ZD7LC",
-      "entity": "St Helena",
-      "start": "2026-12-14",
-      "end": "2027-01-01",
-      "modes": "CW / SSB"
     },
     {
       "call": "ZF2CI",
